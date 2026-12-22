@@ -1,29 +1,18 @@
 # Asset Valuation and Selection
 
-Each folder below is a self-contained practice: MATLAB Live Script (.mlx) code, source data, and the final presentation/answers submitted for grading.
-
-## Projects
+Ten projects on portfolio construction, risk factors, valuation and performance evaluation. Each folder contains the MATLAB Live Script, the source data and the related slides or report.
 
 | # | Project | Description |
 |---|---------|-------------|
-| 1 | [BTC, Inflation & Stock Returns](./Practice1_BTC_Inflation_StockReturns) | Regression analysis of the relationship between Bitcoin, inflation, and equity/index returns (SP500, Nasdaq, IBEX35, Nikkei 225, gold, and others). |
-| 2 | [Risk Factors & CAPM](./Practice2_RiskFactors_CAPM) | Single-factor regression model (CEI risk factor) applied to stock returns: significance testing, residual diagnostics, and CAPM-based expected return estimation. |
-| 3 | [Portfolio Performance Evaluation](./Practice3_Portfolio_Performance_Evaluation) | Evaluation of portfolio performance metrics, referencing Frazzini et al. (2018) "Buffett's Alpha," using Berkshire Hathaway, FTSE World, and Nasdaq 100 data. |
-| 4 | [Financial Advisor & Client Proposal](./Practice4_FinancialAdvisor_ClientProposal) | Role-play exercise: building a Strategic Asset Allocation proposal for a fictional client (Ms. Yanny) based on her financial profile and risk constraints. |
-| 5 | [Risk Parity vs. Markowitz vs. Equally Weighted](./Practice5_RiskParity_vs_Markowitz_vs_EquallyWeighted) | Comparison of three portfolio construction approaches: Risk Parity, Markowitz mean-variance optimization, and Equally Weighted, on robustness and performance. |
-| 6 | [Inflation & Multi-Asset ETFs](./Practice6_Inflation_MultiAsset_ETFs) | Analysis of how inflation (CPI) affects a multi-asset portfolio of stock, bond, and commodity ETFs (plus BTC) using 10+ years of monthly data. |
-| 7 | [BMW DCF Valuation - Monte Carlo](./Practice7_BMW_DCF_Valuation_MonteCarlo) | Discounted Cash Flow valuation of BMW under a conservative scenario, using a Monte Carlo simulation to estimate fair value and CAPM/WACC parameters. |
-| 8 | [Global Asset Allocation](./Practice8_Global_Asset_Allocation) | Strategic asset allocation exercise for a long-only fund (modeled on the Norwegian Oil Fund): building a constrained Markowitz portfolio across Real Estate, Fixed Income, and Large/Small-Cap equities. |
-| 9 | [Market Timing](./Practice9_MarketTiming) | Study of market timing strategies applied to a Dow Jones-based portfolio. |
-| 10 | [Integrated Value Creation / ESG](./Practice10_Integrated_Value_Creation_ESG) | Sustainable finance case study on Fund Sustainability Requirements and SFDR (Sustainable Finance Disclosure Regulation) disclosures. |
+| 1 | [Bitcoin & Inflation](./01_Bitcoin_Inflation) | Bitcoin excess returns, inflation hedging and diversification against stock indexes, with long-only, long-short and restricted portfolios. |
+| 2 | [CEI Risk Factor](./02_CEI_Risk_Factor) | Carbon emission intensity (CEI) as a risk factor: regression significance, residual diagnostics, risk premium and adjustment for the market factor. |
+| 3 | [Performance Evaluation](./03_Performance) | Performance measures for ETF portfolios and Berkshire Hathaway, 2008 to 2024: Sharpe, Treynor, Jensen's alpha, information ratio, M2. |
+| 4 | [Client Proposal](./04_Client_Proposal) | Strategic asset allocation for fictional clients, from risk aversion estimate to consulting agreement. |
+| 5 | [Risk Parity](./05_Risk_Parity) | Risk parity, Markowitz and equally weighted portfolios on Dow Jones stocks, compared in and out of sample. |
+| 6 | [Inflation & ETFs](./06_Inflation_ETFs) | Inflation and market betas of stock, bond and real estate ETFs, plus Bitcoin versus gold, July 2014 to September 2024. |
+| 7 | [BMW DCF](./07_BMW_DCF) | Discounted cash flow valuation of BMW with a Monte Carlo simulation of enterprise and fair value. |
+| 8 | [Global Allocation](./08_Global_Allocation) | Constrained Markowitz allocation for a sovereign fund, valuation of a correlation contract and low-cost replication of a global fund. |
+| 9 | [Market Timing](./09_Market_Timing) | Backtest of SMA, MACD, RSI and GI timing strategies on Dow Jones stocks against a passive benchmark. |
+| 10 | [ESG Value Creation](./10_ESG_Value) | Ranking of investment projects by financial, social and environmental value, with a recommendation for a pension fund. |
 
-## Structure
-
-Each project folder typically contains:
-- .mlx - MATLAB Live Script with the analysis/code
-- Data files (.xlsx, .csv, .mat) - source data used in the analysis
-- Presentation/Answers (.pptx, .pdf, .docx) - final deliverable submitted for the practice
-
-## Author
-
-Edoardo Anfelli (some practices are group projects, credited within each deliverable)
+Some projects were developed as group work.
