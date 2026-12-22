@@ -1,2 +1,16 @@
 /Practice00_Intro_Example
 /Practice0_MATLAB_Intro
+
+# Market price data (Yahoo Finance, Investing.com, MathWorks): kept locally, not redistributed
+/01_Bitcoin_Inflation/*.xlsx
+/03_Performance/BRKb Historical Data_Monthly.xlsx
+/03_Performance/FTSE World Historical Data.csv
+/03_Performance/Nasdaq 100 Historical Data.csv
+/04_Client_Proposal/gld.csv
+/04_Client_Proposal/qqq.csv
+/05_Risk_Parity/dowPortfolio.xlsx
+/06_Inflation_ETFs/*_daily.xlsx
+/07_BMW_DCF/DAX Historical Data.xlsx
+/08_Global_Allocation/Question1Data2.xlsx
+/08_Global_Allocation/Question3Data.xlsx
+/09_Market_Timing/dowPortfolio.xlsx
